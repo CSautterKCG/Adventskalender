@@ -1,6 +1,6 @@
 'use strict';
 
-const YEAR = 2026;
+const YEAR = 2025;
 const DAYS = window.adventPuzzles;
 const PREVIEW = new URLSearchParams(location.search).get('vorschau') === '1';
 const STORAGE = 'adventsknobeln-' + YEAR + (PREVIEW ? '-vorschau' : '');
