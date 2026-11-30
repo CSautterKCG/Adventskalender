@@ -201,9 +201,6 @@ function buildBoard() {
     if (type === 'stars') {
       const region = puzzle.regions[i];
       node.style.setProperty('--region-color', REGION_COLORS[region]);
-      const letter = element('span', 'region-letter', String.fromCharCode(65 + region));
-      letter.setAttribute('aria-hidden', 'true');
-      node.append(letter);
     }
     cells.push({ node, value });
   }

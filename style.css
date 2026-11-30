@@ -149,7 +149,6 @@ a.door:hover { border-color: #ae7932; box-shadow: 0 0 0 1px #ae7932; }
 .relation { position: absolute; transform: translate(-50%, -50%); z-index: 3; display: grid; place-items: center; width: clamp(15px, 3.7vw, 22px); aspect-ratio: 1; border-radius: 50%; pointer-events: none; border: 1px solid #869b8e; background: #fffef7; color: #293e35; font-size: clamp(.71rem, 3vw, .96rem); font-weight: 800; line-height: 1; }
 .candle { background: #f5d48e; color: #613e15; min-width: 1.29em; min-height: 1.29em; display: grid; place-items: center; border-radius: 50%; }
 .moon { color: #284f66; }
-.region-letter { position: absolute; top: 3px; left: 4px; font-size: clamp(.52rem, 2vw, .76rem); font-weight: 720; pointer-events: none; opacity: .82; }
 .placed-star { color: #70440f; font-size: 1.8em; }
 @supports (clip-path: polygon(0 0, 100% 0, 50% 100%)) {
   .placed-star {
