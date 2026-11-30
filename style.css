@@ -150,7 +150,17 @@ a.door:hover { border-color: #ae7932; box-shadow: 0 0 0 1px #ae7932; }
 .candle { background: #f5d48e; color: #613e15; min-width: 1.29em; min-height: 1.29em; display: grid; place-items: center; border-radius: 50%; }
 .moon { color: #284f66; }
 .region-letter { position: absolute; top: 3px; left: 4px; font-size: clamp(.52rem, 2vw, .76rem); font-weight: 720; pointer-events: none; opacity: .82; }
-.placed-star { color: #613e11; font-size: 1.3em; }
+.placed-star { color: #70440f; font-size: 1.8em; }
+@supports (clip-path: polygon(0 0, 100% 0, 50% 100%)) {
+  .placed-star {
+    inline-size: min(62%, 2.65rem);
+    aspect-ratio: 1;
+    font-size: 0;
+    background: #70440f;
+    clip-path: polygon(50% 0, 62% 35%, 100% 35%, 69% 58%, 81% 95%, 50% 72%, 19% 95%, 31% 58%, 0 35%, 38% 35%);
+  }
+}
+.stars .cell.step-hint { --tile: var(--region-color); box-shadow: inset 0 0 0 3px #8b551b; }
 .cell.marked .cell-value { color: #495c56; font-size: .8em; }
 .game-status { min-height: 1.45em; margin: 13px 0; color: var(--muted); font-weight: 640; font-size: .92rem; }
 .game-status.success { color: #1e5d44; }
